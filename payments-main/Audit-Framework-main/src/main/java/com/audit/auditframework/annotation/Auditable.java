@@ -1,5 +1,5 @@
 package com.audit.auditframework.annotation;
-
+import com.audit.auditframework.annotation.Auditable;
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;

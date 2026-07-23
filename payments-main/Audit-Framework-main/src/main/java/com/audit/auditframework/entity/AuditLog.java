@@ -31,7 +31,13 @@ public class AuditLog {
 
 
     private String serviceName;
+private String module;
 
+private String action;
+
+private String customerId;
+
+private String uri;
 
     private String apiName;
 
